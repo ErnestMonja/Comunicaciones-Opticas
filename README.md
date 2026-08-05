@@ -1,3 +1,3 @@
 # Comunicaciones Opticas
 
-Repositorio relacionado al contenido de los cursos de Comunicaciones Ópticas de Marvell.
+Repositorio relacionado al contenido del curso de Comunicaciones Ópticas de Marvell.
